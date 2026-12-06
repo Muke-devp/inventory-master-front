@@ -2,6 +2,7 @@ import { useState, useContext } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { AuthContext } from "../context/AuthContext";
 import { Boxes } from "lucide-react";
+import api from "../api/api";
 
 export default function Login() {
   const [email, setEmail] = useState("");

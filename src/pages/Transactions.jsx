@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
-import axios from "axios";
+import api from "../api/api";
 import Layout from "../components/Layout.jsx";
-import { ArrowDownRight, ArrowUpRight, ArrowLeftRight } from "lucide-react";
+import { ArrowLeftRight } from "lucide-react";
 
 export default function Transactions() {
   const [products, setProducts] = useState([]);
