@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 import { X } from "lucide-react";
+import api from "../api";
 
 export default function AddProductModal({ isOpen, onClose, onProductAdded }) {
   const [categories, setCategories] = useState([]);

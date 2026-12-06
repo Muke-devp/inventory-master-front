@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import Layout from "../components/Layout.jsx";
 import { ArrowLeftRight } from "lucide-react";
+import api from "../api";
 
 export default function Transactions() {
   const [products, setProducts] = useState([]);

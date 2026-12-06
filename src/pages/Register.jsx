@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
-import api from "../api/api";
+import api from "../api";
 import { Boxes } from "lucide-react";
 
 export default function Register() {

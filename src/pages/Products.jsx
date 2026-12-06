@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 import Layout from "../components/Layout.jsx";
 import AddProductModal from "../components/AddProductModal.jsx";
-import { Plus, Trash2, AlertTriangle } from "lucide-react";
+import { Plus, Trash2 } from "lucide-react";
+import api from "../api";
 
 export default function Products() {
   const [products, setProducts] = useState([]);
