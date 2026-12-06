@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import api from "../api/api";
 import Layout from "../components/Layout.jsx";
 import AddProductModal from "../components/AddProductModal.jsx";
 import { Plus, Trash2, AlertTriangle } from "lucide-react";
